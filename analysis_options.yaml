@@ -1,0 +1,24 @@
+include: package:very_good_analysis/analysis_options.yaml
+
+formatter:
+  page_width: 100
+
+analyzer:
+  exclude:
+    - lib/data/database.steps.dart
+    - "**/*.g.dart"
+    - lib/l10n/app_localizations*.dart
+    - test/data/migrations/app/generated/**
+    - build/**
+    - android/**
+    - web/**
+  language:
+    strict-casts: true
+    strict-raw-types: true
+
+linter:
+  rules:
+    # An app, not a library: public API docs are written where they help.
+    public_member_api_docs: false
+    # The formatter wraps at 100 columns.
+    lines_longer_than_80_chars: false

@@ -1,0 +1,490 @@
+{
+  "@@locale": "en",
+  "appTitle": "Habits",
+  "navToday": "Today",
+  "navInsights": "Insights",
+  "navWorkouts": "Workouts",
+  "navSettings": "Settings",
+  "todayTitle": "Today",
+  "backToToday": "Today",
+  "dayProgress": "{done} of {total} done",
+  "@dayProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "allDoneTitle": "All done",
+  "allDoneBody": "Every habit for the day is ticked off.",
+  "keepGoingBody": "{count, plural, =1{One habit to go.} other{{count} habits to go.}}",
+  "@keepGoingBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "atRiskBody": "{count, plural, =1{One streak ends tonight unless you keep it going.} other{{count} streaks end tonight unless you keep them going.}}",
+  "@atRiskBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "nothingDueTitle": "Nothing due",
+  "nothingDueBody": "No habit is scheduled for this day.",
+  "pastDayBody": "Changes here update your streaks.",
+  "otherHabits": "Not due",
+  "newHabit": "New habit",
+  "emptyTitle": "Start small",
+  "emptyBody": "Add one habit you want to keep, or look around with ten weeks of sample history.",
+  "loadSample": "Try with sample data",
+  "streakDays": "{count, plural, =0{No streak} =1{1 day} other{{count} days}}",
+  "@streakDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "streakWeeks": "{count, plural, =0{No streak} =1{1 week} other{{count} weeks}}",
+  "@streakWeeks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "weekProgress": "{done} of {target} this week",
+  "@weekProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "countProgress": "{amount} / {target} {unit}",
+  "@countProgress": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "minutesProgress": "{amount} / {target} min",
+  "@minutesProgress": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "fromWorkouts": "{minutes} min from workouts",
+  "@fromWorkouts": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "defaultUnit": "times",
+  "restDay": "Rest day",
+  "markDone": "Mark {name} done",
+  "@markDone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "markNotDone": "Mark {name} not done",
+  "@markNotDone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "addOne": "Add one to {name}",
+  "@addOne": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "logMinutes": "Log minutes for {name}",
+  "@logMinutes": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "undone": "{name} is not done",
+  "@undone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "undo": "Undo",
+  "restDaySet": "Rest day for {name}: the streak is safe",
+  "@restDaySet": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "amountSheetTitle": "{name} on {date}",
+  "@amountSheetTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "doneSwitch": "Done",
+  "restDaySwitch": "Rest day",
+  "restDayHint": "Sick, travelling or resting: the day doesn't count against your streak.",
+  "decrease": "Less",
+  "increase": "More",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "edit": "Edit",
+  "currentStreak": "Streak",
+  "bestStreak": "Best",
+  "last30Days": "Last 30 days",
+  "timesDone": "Times done",
+  "calendarHint": "Tap a day to change it.",
+  "previousMonth": "Previous month",
+  "nextMonth": "Next month",
+  "weeklyChart": "Last 12 weeks",
+  "scheduleDaily": "Every day",
+  "scheduleTimesPerWeek": "{count, plural, =1{Once a week} =2{Twice a week} other{{count} times a week}}",
+  "@scheduleTimesPerWeek": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderAt": "Reminder at {time}",
+  "@reminderAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "noReminder": "No reminder",
+  "goalCount": "{target} {unit} a day",
+  "@goalCount": {
+    "placeholders": {
+      "target": {
+        "type": "int"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "goalMinutes": "{target} min a day",
+  "@goalMinutes": {
+    "placeholders": {
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "linkedWorkouts": "Workout minutes count towards it",
+  "startedOn": "Tracking since {date}",
+  "@startedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "archive": "Archive",
+  "unarchive": "Restore",
+  "archivedBanner": "Archived: it no longer appears on Today.",
+  "deleteHabitTitle": "Delete {name}?",
+  "@deleteHabitTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteHabitBody": "Its whole history goes too. Archive it instead to keep the history.",
+  "habitNotFound": "This habit no longer exists.",
+  "markDoneState": "done",
+  "markPartialState": "partly done",
+  "markSkippedState": "rest day",
+  "markMissedState": "missed",
+  "markOpenState": "not done yet",
+  "markNotDueState": "not due",
+  "weekBar": "Week of {date}: {count} done",
+  "@weekBar": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "moreActions": "More",
+  "editHabitTitle": "Edit habit",
+  "nameLabel": "Name",
+  "nameHint": "Drink water",
+  "nameRequired": "Give it a name",
+  "iconLabel": "Icon",
+  "colorLabel": "Colour",
+  "colorName": "Colour {index}",
+  "@colorName": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "measureLabel": "Measure",
+  "kindCheck": "Done",
+  "kindCount": "Count",
+  "kindMinutes": "Minutes",
+  "targetLabel": "Daily target",
+  "unitLabel": "Unit",
+  "unitHint": "glasses",
+  "scheduleLabel": "When",
+  "scheduleOnDays": "Some days",
+  "schedulePerWeek": "Per week",
+  "pickDays": "Pick at least one day",
+  "timesPerWeekLabel": "Times a week",
+  "reminderLabel": "Reminder",
+  "reminderOff": "Off",
+  "remindersOnlyAndroid": "Reminders work in the Android app.",
+  "linkWorkoutsLabel": "Count workout minutes",
+  "linkWorkoutsHint": "Logged workouts add their minutes to this habit.",
+  "insightsTitle": "Insights",
+  "rangeDays": "{count} days",
+  "@rangeDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "completion": "Completion",
+  "checkIns": "Check-ins",
+  "perfectDays": "Perfect days",
+  "bestDay": "Best day",
+  "heatmapTitle": "Last 26 weeks",
+  "heatmapLess": "Less",
+  "heatmapMore": "More",
+  "heatmapCell": "{date}: {done} of {due}",
+  "@heatmapCell": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "done": {
+        "type": "int"
+      },
+      "due": {
+        "type": "int"
+      }
+    }
+  },
+  "byWeekday": "By weekday",
+  "perHabit": "Habits",
+  "noInsights": "Nothing to show yet. Check in for a few days and come back.",
+  "workoutsTitle": "Workouts",
+  "intervalTimer": "Interval timer",
+  "logWorkout": "Log workout",
+  "thisWeek": "This week",
+  "minutesShort": "{minutes} min",
+  "@minutesShort": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "workoutCount": "{count, plural, =0{No workouts} =1{1 workout} other{{count} workouts}}",
+  "@workoutCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "weeklyMinutes": "Minutes per week",
+  "noWorkouts": "No workouts yet. Start the interval timer or log one you did.",
+  "calories": "≈ {kcal} kcal",
+  "@calories": {
+    "placeholders": {
+      "kcal": {
+        "type": "int"
+      }
+    }
+  },
+  "roundsDone": "{count, plural, =1{1 round} other{{count} rounds}}",
+  "@roundsDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "workoutDeleted": "Workout deleted",
+  "workoutRun": "Run",
+  "workoutWalk": "Walk",
+  "workoutCycle": "Cycle",
+  "workoutStrength": "Strength",
+  "workoutYoga": "Yoga",
+  "workoutHiit": "HIIT",
+  "workoutSwim": "Swim",
+  "workoutOther": "Other",
+  "typeLabel": "Type",
+  "durationLabel": "Duration",
+  "startedLabel": "Started",
+  "noteLabel": "Note",
+  "presetsLabel": "Presets",
+  "workLabel": "Work",
+  "restLabel": "Rest",
+  "roundsLabel": "Rounds",
+  "totalTime": "Total {time}",
+  "@totalTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "start": "Start",
+  "pause": "Pause",
+  "resume": "Resume",
+  "skip": "Skip",
+  "finish": "Finish",
+  "phaseWarmup": "Warm up",
+  "phaseWork": "Work",
+  "phaseRest": "Rest",
+  "phaseCooldown": "Cool down",
+  "phaseDone": "Done",
+  "roundOf": "Round {round} of {rounds}",
+  "@roundOf": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      },
+      "rounds": {
+        "type": "int"
+      }
+    }
+  },
+  "saveWorkoutTitle": "Save this workout?",
+  "saveWorkoutBody": "{time} of {type}.",
+  "@saveWorkoutBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "discard": "Discard",
+  "workoutSaved": "Workout saved",
+  "settingsTitle": "Settings",
+  "themeLabel": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "dynamicColorLabel": "Wallpaper colours",
+  "dynamicColorHint": "Android 12 and later",
+  "firstWeekdayLabel": "Week starts on",
+  "weightLabel": "Weight",
+  "weightHint": "For workout calorie estimates",
+  "weightUnset": "Not set",
+  "weightValue": "{kg} kg",
+  "@weightValue": {
+    "placeholders": {
+      "kg": {
+        "type": "String"
+      }
+    }
+  },
+  "weightDialogLabel": "Weight in kg",
+  "clear": "Clear",
+  "remindersLabel": "Reminders",
+  "remindersHint": "A notification at each habit's reminder time",
+  "remindersBlocked": "Notifications are blocked for this app. Allow them in Android settings.",
+  "allowNotifications": "Allow",
+  "onTimeLabel": "On-time reminders",
+  "onTimeHint": "Without this, Android may deliver reminders up to an hour late.",
+  "widgetLabel": "Home-screen widget",
+  "widgetHint": "Long-press your home screen, pick Widgets and add Habits to tick off habits without opening the app.",
+  "archivedHabits": "Archived habits",
+  "noArchived": "No archived habits.",
+  "sampleDataLabel": "Load sample data",
+  "sampleDataHint": "Replaces your habits and workouts with ten weeks of example history",
+  "sampleDataConfirm": "Replace all habits and workouts with sample data?",
+  "replace": "Replace",
+  "aboutLabel": "About",
+  "aboutBody": "A habit and workout tracker built with Flutter. The code is open source.",
+  "reminderChannelName": "Habit reminders",
+  "reminderChannelDescription": "A nudge at each habit's reminder time",
+  "reminderDone": "Done",
+  "reminderBodyCheck": "Tap Done once it's done.",
+  "reminderBodyAmount": "Today's goal: {target} {unit}",
+  "@reminderBodyAmount": {
+    "placeholders": {
+      "target": {
+        "type": "int"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderBodyMinutes": "Today's goal: {target} min",
+  "@reminderBodyMinutes": {
+    "placeholders": {
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "widgetTitle": "Today",
+  "widgetEmpty": "Nothing due today",
+  "widgetStale": "Open Habits to start the day",
+  "errorTitle": "Something went wrong",
+  "retry": "Try again"
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">आदतें</string>
+    <string name="widget_name">आज की आदतें</string>
+    <string name="widget_description">होम स्क्रीन से आज की आदतें पूरी करें</string>
+    <string name="widget_open_app">आदतें खोलें</string>
+    <string name="widget_done">पूरा</string>
+    <string name="widget_not_done">बाकी</string>
+</resources>

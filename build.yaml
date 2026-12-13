@@ -1,0 +1,11 @@
+targets:
+  $default:
+    builders:
+      drift_dev:
+        options:
+          databases:
+            app: lib/data/database.dart
+          schema_dir: drift_schemas/
+          test_dir: test/data/migrations/
+          # Readable dates in the database file: '2026-12-13T07:00:00.000'.
+          store_date_time_values_as_text: true
